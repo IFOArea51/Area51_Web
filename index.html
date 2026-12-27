@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingeniería Area51 — Ingeniero Fredy Ortiz | Computadores, Electrónica y Mantenimiento en Chiquinquirá</title>
+  <meta
+    name="description"
+    content="Ingeniería Area51 en Chiquinquirá, Boyacá. Único local: Cl. 18 # 10 - 09. Mantenimiento de PC y portátiles, reparación electrónica, impresoras, consolas, accesorios y repuestos, con garantía. Atiende el ingeniero Fredy Ortiz."
+  >
+  <meta name="theme-color" content="#0A0B0D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ingeniería Area51 — Ingeniero Fredy Ortiz">
+  <meta property="og:description" content="Mantenimiento y reparación de computadores, impresoras y consolas, y venta de accesorios, con garantía. Chiquinquirá, Boyacá.">
+  <meta property="og:url" content="https://www.area51.com.co/">
+  <meta property="og:image" content="https://www.area51.com.co/assets/images/taller/local-interior.jpg">
+  <meta property="og:image:width" content="1063">
+  <meta property="og:image:height" content="598">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ComputerStore",
+      "name": "Ingeniería Area51 - Ingeniero Fredy Ortiz",
+      "url": "https://www.area51.com.co/",
+      "telephone": "+573103839770",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cl. 18 # 10 - 09",
+        "addressLocality": "Chiquinquirá",
+        "addressRegion": "Boyacá",
+        "addressCountry": "CO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 5.6178862,
+        "longitude": -73.815754
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "13:00",
+          "closes": "19:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "reviewCount": "25"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Indicador de progreso de lectura sutil impulsado por CSS scroll() -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navegación principal adaptativa (inline en pantallas amplias / popover nativo en compacto) -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="site-logo" href="#inicio" aria-label="Ingeniería Area51 — Inicio">
+        <span class="logo-emblem" aria-hidden="true">
+          <img src="assets/logo-area51.svg" alt="" width="26" height="38">
+        </span>
+        <span class="logo-text">
+          <span class="logo-title">AREA51</span>
+          <span class="logo-sub">INGENIERÍA · FREDY ORTIZ</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Principal">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>Menú</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#inicio" aria-current="page">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#laboratorio">Taller</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#opiniones">Reseñas</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li class="menu-cta-item">
+            <button
+              type="button"
+              class="btn btn-primary btn-sm"
+              data-open-diagnostic
+              data-service="Diagnóstico general"
+            >
+              Pedir revisión
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-status-row">
+            <span class="status-pill" id="live-status-pill" data-state="checking">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="live-status-text">Horario en vivo · Chiquinquirá</span>
+            </span>
+            <span class="mono-tag">ÚNICO LOCAL · CL. 18 # 10 - 09</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Vendemos, reparamos y cuidamos tu <span class="text-gold">computador</span>.
+          </h1>
+
+          <p class="hero-motto">Servimos con tecnología, trabajamos como para Dios.</p>
+
+          <p class="hero-lead">
+            Somos <strong>Ingeniería Area51</strong>, tienda y taller de computadores en Chiquinquirá. Llevamos
+            unos 20 años atendiendo a la gente de la ciudad con honestidad y respeto, con el
+            <strong>ingeniero Fredy Ortiz</strong> al frente.
+          </p>
+
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-open-diagnostic
+              data-service="Diagnóstico o cotización"
+            >
+              <span>Pedir revisión</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <a
+              class="btn btn-outline"
+              href="https://wa.me/573103839770?text=Hola%20Ingenier%C3%ADa%20Area51%2C%20quisiera%20hacer%20una%20consulta%20sobre%20sus%20servicios."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.5 11.8A8.5 8.5 0 0 1 8.1 19.3L3.5 20.5L4.8 16A8.5 8.5 0 1 1 20.5 11.8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+              <span>WhatsApp 310 383 9770</span>
+            </a>
+          </div>
+
+          <dl class="hero-telemetry" aria-label="Indicadores del local">
+            <div class="telemetry-item">
+              <dt>Google Maps</dt>
+              <dd><strong>4.5 ★</strong> <span class="muted">· 25 opiniones</span></dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>Abrimos</dt>
+              <dd><strong>7 días</strong> <span class="muted">· domingo en la tarde</span></dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>Te atiende</dt>
+              <dd><strong>Ing. Fredy Ortiz</strong></dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="visual-frame visual-frame--hero">
+            <img
+              src="assets/images/taller/local-interior.jpg"
+              alt="Interior del local de Ingeniería Area51: mostrador con audífonos y vitrinas con teclados, parlantes y accesorios"
+              width="1063"
+              height="598"
+              fetchpriority="high"
+            >
+            <div class="visual-vignette" aria-hidden="true"></div>
+            <div class="visual-hud-top" aria-hidden="true">
+              <span class="hud-chip"><span class="hud-dot"></span> NUESTRO LOCAL</span>
+              <span class="hud-code">A51</span>
+            </div>
+            <div class="visual-hud-bottom" aria-hidden="true">
+              <span>Tienda y taller · Cl. 18 # 10 - 09</span>
+            </div>
+            <div class="frame-corners" aria-hidden="true"></div>
+          </div>
+
+          <figcaption class="hero-caption-bar">
+            <span>Tienda y taller en un solo lugar</span>
+            <span>Computadores · Accesorios · Reparación</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BANDA DE CONFIANZA / CAPACIDADES -->
+    <section class="capabilities-strip" aria-label="Especialidades clave">
+      <div class="container">
+        <ul class="capabilities-list">
+          <li>
+            <span class="cap-index" aria-hidden="true">01</span>
+            <span>Mantenimiento de PC y portátiles</span>
+          </li>
+          <li>
+            <span class="cap-index" aria-hidden="true">02</span>
+            <span>Reparación electrónica y microsoldadura</span>
+          </li>
+          <li>
+            <span class="cap-index" aria-hidden="true">03</span>
+            <span>Accesorios, cables y convertidores</span>
+          </li>
+          <li>
+            <span class="cap-index" aria-hidden="true">04</span>
+            <span>Todo con garantía</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICIOS ESPECIALIZADOS (BENTO GRID) -->
+    <section class="section" id="servicios" aria-labelledby="servicios-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">LO QUE HACEMOS</p>
+          <h2 id="servicios-heading">Todo para tu computador, en un solo lugar.</h2>
+          <p class="section-intro">
+            Primero revisamos el equipo y te decimos la verdad: qué tiene, cuánto cuesta y si vale la pena
+            arreglarlo. Tú decides si seguimos, y siempre te damos garantía.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-featured reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">MANTENIMIENTO</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3V5M12 19V21M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M3 12H5M19 12H21M4.93 19.07L6.34 17.66M17.66 6.34L19.07 4.93" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Mantenimiento de PC y portátiles</h3>
+            <p>
+              <strong>Físico:</strong> desarmamos el equipo completo, limpiamos todas las partes internas,
+              cambiamos la pasta térmica por Arctic MX-4 y lubricamos la ventilación.
+              <strong>De sistema:</strong> copiamos tus archivos, instalamos el sistema desde cero y dejamos
+              los controladores originales y los programas básicos.
+            </p>
+            <ul class="card-tags">
+              <li>Limpieza interna</li>
+              <li>Cambio de pasta térmica</li>
+              <li>Sistema y programas</li>
+            </ul>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Mantenimiento preventivo o correctivo"
+              >
+                Pedir mantenimiento
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card bento-featured reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">REPARACIÓN</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="7" width="10" height="10" rx="1.5" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M9 3V7M15 3V7M9 17V21M15 17V21M3 9H7M3 15H7M17 9H21M17 15H21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Reparación electrónica de portátiles y PC</h3>
+            <p>
+              Equipos que no encienden, no cargan, se apagan solos o no dan imagen. Cambiamos puertos de carga,
+              pantallas, teclados y bisagras, y reparamos fuentes de poder.
+            </p>
+            <ul class="card-tags">
+              <li>No enciende o no carga</li>
+              <li>Puertos de carga</li>
+              <li>Pantalla, teclado o bisagras</li>
+            </ul>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Reparación electrónica"
+              >
+                Pedir revisión
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">MICROSOLDADURA</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M20 4L11 13M11 13L8.5 12.5L7 17L11.5 15.5L11 13ZM4 20H20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Microsoldadura y placas</h3>
+            <p>
+              Cuando la falla está en la placa, la revisamos componente por componente y reemplazamos la pieza
+              dañada. Así, muchas veces, no hay que cambiar la placa completa.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Microsoldadura o reparación de placa"
+              >
+                Consultar mi caso
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">ACCESORIOS</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="2.5" y="6.5" width="19" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M6.5 10.5H7.5M10.5 10.5H11.5M14.5 10.5H15.5M7 14H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Accesorios, repuestos e insumos</h3>
+            <p>
+              Cables, convertidores, cargadores, audífonos, teclados, mouse y controles. También discos SSD,
+              memorias, pantallas y otros repuestos. Dinos el modelo y buscamos el que te sirve.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Accesorios, repuestos o insumos"
+              >
+                Preguntar si hay
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">VENTA</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M8 20H16M12 16V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Computadores nuevos y armados</h3>
+            <p>
+              Portátiles, todo en uno y computadores de escritorio. Si prefieres uno armado, nos cuentas para
+              qué lo necesitas y cuánto quieres invertir, y te proponemos las piezas.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Venta o ensamble de computador"
+              >
+                Cotizar equipo
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">MÁS EQUIPOS</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 8V3H17V8M7 17H4V8H20V17H17M7 14H17V21H7V14Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Impresoras, consolas y parlantes</h3>
+            <p>
+              También les hacemos servicio técnico. En consolas atendemos todas menos PS5. Cuéntanos la marca, el
+              modelo y qué le pasa.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Impresora, consola o parlante"
+              >
+                Pedir revisión
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">TUS DATOS</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="5.5" rx="7.5" ry="2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 5.5V18.5C4.5 19.9 7.9 21 12 21C16.1 21 19.5 19.9 19.5 18.5V5.5M4.5 12C4.5 13.4 7.9 14.5 12 14.5C16.1 14.5 19.5 13.4 19.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Recuperación y copias de seguridad</h3>
+            <p>
+              Intentamos rescatar fotos y documentos de discos o equipos que fallan, y te decimos con franqueza
+              qué se puede recuperar. También dejamos lista tu copia de seguridad.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Recuperación de datos o copia de seguridad"
+              >
+                Preguntar por mis datos
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-item" data-spotlight>
+            <div class="card-top">
+              <span class="card-code">NEGOCIOS</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="5" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="5" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="19" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M12 7.5V12M12 12L6.8 16M12 12L17.2 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Soporte para negocios</h3>
+            <p>
+              Apoyo con los computadores, las impresoras, la red y las copias de seguridad de oficinas y
+              comercios de Chiquinquirá y la región.
+            </p>
+            <div class="card-footer">
+              <button
+                type="button"
+                class="text-action"
+                data-open-diagnostic
+                data-service="Soporte a empresas o redes"
+              >
+                Hablar con nosotros
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO INFORMATIVO CON FILTROS -->
+    <section class="section section-surface" id="catalogo" aria-labelledby="catalogo-heading">
+      <div class="container">
+        <div class="catalog-banner reveal-item">
+          <div class="catalog-banner-copy">
+            <p class="eyebrow">EN LA TIENDA</p>
+            <h2 id="catalogo-heading">Lo que encuentras en el local.</h2>
+            <p>
+              El inventario cambia seguido. Dinos qué buscas por WhatsApp y te confirmamos si lo tenemos
+              y cuánto vale. Si no está, lo cotizamos por encargo.
+            </p>
+          </div>
+          <div class="catalog-banner-media">
+            <div class="visual-frame visual-frame--editorial">
+              <img
+                src="assets/images/taller/accesorios.jpg"
+                alt="Mostrador y vitrinas del local con audífonos, controles, teclados y otros accesorios"
+                width="598"
+                height="448"
+                loading="lazy"
+              >
+              <div class="visual-vignette" aria-hidden="true"></div>
+              <div class="visual-hud-top" aria-hidden="true">
+                <span class="hud-chip">EN NUESTRA TIENDA</span>
+                
+              </div>
+              <div class="frame-corners" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <search class="catalog-controls" aria-label="Filtrar catálogo">
+          <div class="filter-pills" role="group" aria-label="Categorías del catálogo">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-pill" data-filter="computadores" aria-pressed="false">Computadores</button>
+            <button type="button" class="filter-pill" data-filter="accesorios" aria-pressed="false">Accesorios</button>
+            <button type="button" class="filter-pill" data-filter="reparacion" aria-pressed="false">Reparación</button>
+            <button type="button" class="filter-pill" data-filter="mantenimiento" aria-pressed="false">Mantenimiento</button>
+          </div>
+          <p class="filter-count" id="catalog-count" aria-live="polite">Mostrando 6 opciones</p>
+        </search>
+
+        <div class="catalog-grid" id="catalog-grid">
+          <!-- Renderizado dinámicamente desde js/config.js para edición centralizada -->
+        </div>
+      </div>
+    </section>
+
+    <!-- LABORATORIO Y PROTOCOLO DE INGENIERÍA -->
+    <section class="section" id="laboratorio" aria-labelledby="lab-heading">
+      <div class="container lab-layout">
+        <div class="lab-media-col reveal-item">
+          <figure class="lab-figure">
+            <div class="visual-frame visual-frame--editorial">
+              <img
+                src="assets/images/taller/placa-portatil.jpg"
+                alt="Placa base de un portátil abierta en el taller, con el procesador y el chip gráfico a la vista"
+                width="912"
+                height="684"
+                loading="lazy"
+              >
+              <div class="visual-vignette" aria-hidden="true"></div>
+              <div class="visual-hud-top" aria-hidden="true">
+                <span class="hud-chip">EN NUESTRO TALLER</span>
+                
+              </div>
+              <div class="frame-corners" aria-hidden="true"></div>
+            </div>
+            <figcaption class="lab-figcaption">
+              
+              <span>Placa de un portátil durante el mantenimiento.</span>
+            </figcaption>
+          </figure>
+
+          <aside class="director-card" aria-label="Quién te atiende">
+            <div class="director-badge" aria-hidden="true">FO</div>
+            <div>
+              <p class="director-role">QUIÉN TE ATIENDE</p>
+              <h3 class="director-name">Ingeniero Fredy Ortiz</h3>
+              <p class="director-desc">
+                Ingeniero de sistemas, graduado cum laude. Atiende en el local y te explica qué tiene tu
+                equipo en palabras sencillas.
+              </p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="lab-content-col">
+          <p class="eyebrow">CÓMO TRABAJAMOS</p>
+          <h2 id="lab-heading">Qué pasa cuando nos dejas tu equipo.</h2>
+          <p class="section-intro">
+            Lo cuidamos como si fuera nuestro, y siempre sabes en qué va.
+          </p>
+
+          <ol class="protocol-list">
+            <li class="protocol-step reveal-item">
+              <span class="step-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Lo recibimos y lo anotamos</h3>
+                <p>
+                  Registramos cómo llega el equipo, qué accesorios dejas y qué falla tiene. Te llevas un ticket con un código para consultar el estado desde el celular.
+                </p>
+              </div>
+            </li>
+            <li class="protocol-step reveal-item">
+              <span class="step-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Lo revisamos</h3>
+                <p>
+                  Miramos disco, memoria, batería, temperatura y lo que haga falta hasta encontrar la causa.
+                </p>
+              </div>
+            </li>
+            <li class="protocol-step reveal-item">
+              <span class="step-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Te decimos cuánto cuesta</h3>
+                <p>
+                  Te explicamos las opciones y el precio. No hacemos ningún arreglo sin tu aprobación.
+                </p>
+              </div>
+            </li>
+            <li class="protocol-step reveal-item">
+              <span class="step-num" aria-hidden="true">04</span>
+              <div>
+                <h3>Lo probamos y te lo entregamos</h3>
+                <p>
+                  Antes de avisarte probamos teclado, sonido, cámara, wifi, puertos y carga. Te lo llevas con garantía.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE TRABAJOS DE LABORATORIO -->
+    <section class="section section-surface section-gallery" id="galeria" aria-labelledby="galeria-heading">
+      <div class="gallery-bg-lines" aria-hidden="true"></div>
+      <div class="container">
+        <div class="gallery-top">
+          <div class="section-header gallery-header">
+            <p class="eyebrow">TRABAJOS DEL TALLER</p>
+            <h2 id="galeria-heading">Así se ve nuestro trabajo.</h2>
+            <p class="section-intro">
+              Fotos reales de equipos atendidos en nuestro taller de Chiquinquirá. Toca cualquiera para
+              verla más grande.
+            </p>
+          </div>
+
+          <search class="gallery-controls" aria-label="Filtrar galería de trabajos">
+            <div class="filter-pills" role="group" aria-label="Categorías de trabajos">
+              <button type="button" class="filter-pill is-active" data-gallery-filter="all" aria-pressed="true">Todos</button>
+              <button type="button" class="filter-pill" data-gallery-filter="mantenimiento" aria-pressed="false">Mantenimiento</button>
+              <button type="button" class="filter-pill" data-gallery-filter="ensambles" aria-pressed="false">PC armados</button>
+              <button type="button" class="filter-pill" data-gallery-filter="upgrades" aria-pressed="false">Mejoras</button>
+            </div>
+            <p class="filter-count" id="gallery-count" aria-live="polite">Mostrando 6 trabajos</p>
+          </search>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Renderizado dinámicamente desde js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- OPINIONES REALES DE GOOGLE -->
+    <section class="section" id="opiniones" aria-labelledby="opiniones-heading">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <p class="eyebrow">RESEÑAS EN GOOGLE</p>
+            <h2 id="opiniones-heading">Lo que dicen nuestros clientes.</h2>
+          </div>
+
+          <div class="rating-summary-card" aria-label="Calificación promedio 4.5 de 5 basada en 25 opiniones en Google">
+            <div class="rating-score">
+              <span class="score-number">4.5</span>
+              <div>
+                <div class="stars stars--partial" style="--rating: 4.5" aria-hidden="true">★★★★★</div>
+                <p class="score-meta">Basado en 25 opiniones en Google</p>
+              </div>
+            </div>
+            <a
+              class="btn btn-outline btn-sm"
+              href="https://www.google.com/maps/place/Ingenier%C3%ADa+Area51+-+Ingeniero+Fredy+Ortiz/@5.6178862,-73.815754,17z/data=!3m1!4b1!4m6!3m5!1s0x8e41c9b785ed127d:0xb3c11c1d5e31a6f9!8m2!3d5.6178862!4d-73.815754!16s%2Fg%2F11c1q9xy8m"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver perfil en Google
+            </a>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review-card reveal-item">
+            <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>
+              <p>“Un muy buen negocio, buena atención, productos de muy buena calidad muy buena.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Diego Andrés García Santafé</strong>
+              <span>Reseña en <cite>Google Maps</cite></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal-item">
+            <div class="review-stars" aria-label="4 de 5 estrellas">★★★★☆</div>
+            <blockquote>
+              <p>“Excelente servicio, muy conforme.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Jazmany · Local Guide</strong>
+              <span>Reseña en <cite>Google Maps</cite></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal-item">
+            <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>
+              <p>“Excelente la atención, muy queridos.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Ricardo Vega</strong>
+              <span>Reseña en <cite>Google Maps</cite></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (NATIVE <details> ACCORDION) -->
+    <section class="section section-surface" id="preguntas" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">PREGUNTAS FRECUENTES</p>
+          <h2 id="faq-heading">Lo que más nos preguntan.</h2>
+          <p class="section-intro">
+            Si tu duda no está aquí, escríbenos por WhatsApp.
+          </p>
+          <button
+            type="button"
+            class="btn btn-outline btn-sm faq-toggle-all"
+            commandfor="faq-accordion"
+            command="--toggle-all"
+            aria-expanded="false"
+          >
+            <span class="expand">Expandir todas</span>
+            <span class="collapse">Contraer todas</span>
+          </button>
+        </div>
+
+        <section class="accordion" id="faq-accordion" aria-label="Listado de preguntas frecuentes">
+          <details open>
+            <summary>¿Qué venden en la tienda?</summary>
+            <div class="details-body">
+              <p>
+                Portátiles, computadores de escritorio, discos SSD, memoria RAM, teclados, mouse, audífonos, parlantes, cargadores, cables y convertidores. Si buscas una referencia que no tenemos, la cotizamos por encargo.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mi portátil no enciende o no carga. ¿Lo revisan?</summary>
+            <div class="details-body">
+              <p>
+                Sí. Tráelo con su cargador, porque a veces la falla está ahí. Lo revisamos y te decimos qué tiene y cuánto cuesta antes de hacer cualquier arreglo.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mi computador está lento. ¿Qué le conviene?</summary>
+            <div class="details-body">
+              <p>
+                Depende. Si todavía usa disco mecánico, cambiarlo por un SSD es lo que más se nota. A veces basta con memoria RAM, una limpieza o reinstalar el sistema. Lo revisamos primero para no venderte algo que no necesitas.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Dan garantía?</summary>
+            <div class="details-body">
+              <p>
+                Siempre, tanto en lo que vendemos como en lo que reparamos. El tiempo depende del producto o del arreglo, así que pregúntanos cuánto cubre el tuyo. Si algo no quedó bien, tráelo al local y lo revisamos.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Arreglan impresoras, consolas y parlantes?</summary>
+            <div class="details-body">
+              <p>
+                Sí. Revisamos impresoras, parlantes y todas las consolas menos la PS5. Trae el equipo con su cable o cargador y te decimos qué tiene antes de arreglarlo.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Hacen microsoldadura?</summary>
+            <div class="details-body">
+              <p>
+                Sí. La usamos cuando el daño está en la placa, por ejemplo en el conector de carga o en un componente quemado. Primero revisamos si vale la pena repararla y te damos el precio.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Tienen otras sedes?</summary>
+            <div class="details-body">
+              <p>
+                No. Nuestro único local está en la <strong>Cl. 18 # 10 - 09</strong> y te atendemos por
+                WhatsApp en el <strong>310 383 9770</strong>. Si tu recibo tiene otra dirección, ese servicio no se
+                hizo en este local.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Abren los domingos?</summary>
+            <div class="details-body">
+              <p>
+                Sí, solo en la tarde. De lunes a sábado atendemos de <strong>8:00 a. m. a 7:00 p. m.</strong> y los domingos de
+                <strong>1:00 p. m. a 7:00 p. m.</strong> Los festivos el horario puede cambiar; confírmalo por WhatsApp.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Puedo cotizar un equipo o reparación antes de llevarlo al local?</summary>
+            <div class="details-body">
+              <p>
+                Sí. Usa el botón <strong>Pedir revisión</strong> o el formulario para contarnos la marca, el modelo y la falla por WhatsApp al <strong>310 383 9770</strong>. Para una reparación, el precio final te lo damos después de revisar el equipo.
+              </p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN, HORARIOS Y CONTACTO -->
+    <section class="section" id="ubicacion" aria-labelledby="ubicacion-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">VISÍTANOS O ESCRÍBENOS</p>
+          <h2 id="ubicacion-heading">Un solo local, en la Calle 18.</h2>
+          <p class="section-intro">
+            Atendemos únicamente en la <strong>Cl. 18 # 10 - 09, Chiquinquirá</strong>, y por el WhatsApp <strong>310 383 9770</strong>. Aquí te recibe el ingeniero Fredy Ortiz.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Columna izquierda: Datos, Horarios y Mapa -->
+          <div class="location-panel">
+            <div class="info-cards-row">
+              <div class="info-card">
+                <p class="info-label">NUESTRO ÚNICO LOCAL</p>
+                <p class="info-value">Cl. 18 # 10 - 09</p>
+                <p class="info-sub">Chiquinquirá, Boyacá</p>
+                <div class="info-actions">
+                  <a
+                    class="inline-link"
+                    href="https://www.google.com/maps/place/Ingenier%C3%ADa+Area51+-+Ingeniero+Fredy+Ortiz/@5.6178862,-73.815754,17z/data=!3m1!4b1!4m6!3m5!1s0x8e41c9b785ed127d:0xb3c11c1d5e31a6f9!8m2!3d5.6178862!4d-73.815754!16s%2Fg%2F11c1q9xy8m"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Abrir en Google Maps →
+                  </a>
+                  <button type="button" class="copy-btn" data-copy="Cl. 18 # 10 - 09, Chiquinquirá, Boyacá">
+                    Copiar dirección
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <p class="info-label">TELÉFONO Y WHATSAPP</p>
+                <p class="info-value">
+                  <a class="phone-link" href="tel:+573103839770">+57 310 383 9770</a>
+                </p>
+                <p class="info-sub">Atención directa · area51.com.co</p>
+                <div class="info-actions">
+                  <a
+                    class="inline-link"
+                    href="https://wa.me/573103839770"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Chatear por WhatsApp →
+                  </a>
+                  <button type="button" class="copy-btn" data-copy="3103839770">
+                    Copiar número
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="schedule-card">
+              <div class="schedule-head">
+                <h3>Horarios de atención</h3>
+                <span class="mono-meta" id="schedule-today-badge">Hora Colombia (COT)</span>
+              </div>
+              <dl class="schedule-list" id="schedule-list">
+                <!-- Se marca el día actual con JS -->
+              </dl>
+              <p class="schedule-note">
+                Los festivos el horario puede cambiar. Confírmalo por WhatsApp.
+              </p>
+            </div>
+
+            <figure class="storefront">
+              <img
+                src="assets/images/taller/fachada.jpg"
+                alt="Fachada de Ingeniería Area51 en la Calle 18 # 10 - 09, con aviso negro y verde y el logo del extraterrestre"
+                width="598"
+                height="448"
+                loading="lazy"
+              >
+              <figcaption>Así nos encuentras: busca el aviso negro y verde.</figcaption>
+            </figure>
+
+            <div class="map-frame">
+              <iframe
+                title="Mapa interactivo de ubicación de Ingeniería Area51 en Cl. 18 # 10 - 09, Chiquinquirá, Boyacá"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-73.8192%2C5.6155%2C-73.8123%2C5.6202&layer=mapnik&marker=5.6178862%2C-73.815754"
+                width="600"
+                height="270"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Formulario accesible de consulta / cotización -->
+          <div class="form-panel">
+            <h3 id="contact-form-heading">Cuéntanos qué necesitas</h3>
+            <p class="form-lead">
+              Llena estos datos y se abre WhatsApp con el mensaje listo para enviar.
+            </p>
+
+            <form
+              id="contact-form"
+              class="tech-form"
+              aria-labelledby="contact-form-heading"
+              novalidate
+            >
+              <div class="field">
+                <label for="contact-name">Nombre completo <span class="req" aria-hidden="true">*</span></label>
+                <span id="contact-name-hint" class="hint">Cómo prefieres que te llamemos al responderte.</span>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  required
+                  minlength="2"
+                  maxlength="80"
+                  autocomplete="name"
+                  enterkeyhint="next"
+                  aria-describedby="contact-name-hint"
+                  data-error="contact-name-error"
+                >
+                <div id="contact-name-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Ingresa tu nombre (al menos 2 caracteres).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-phone">Teléfono o WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                <span id="contact-phone-hint" class="hint">Ej: 310 000 0000 (10 dígitos en Colombia).</span>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  required
+                  inputmode="tel"
+                  autocomplete="tel"
+                  pattern="[\d\s\+\-\(\)]{7,20}"
+                  enterkeyhint="next"
+                  aria-describedby="contact-phone-hint"
+                  data-error="contact-phone-error"
+                >
+                <div id="contact-phone-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Ingresa un número de teléfono válido para contactarte.
+                </div>
+              </div>
+
+              <fieldset class="radio-fieldset">
+                <legend>¿En qué podemos ayudarte? <span class="req" aria-hidden="true">*</span></legend>
+                <div class="radio-grid">
+                  <div class="radio-option">
+                    <input type="radio" id="svc-venta" name="service" value="Venta de computador / ensamble" required checked>
+                    <label for="svc-venta">Comprar computador</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" id="svc-accesorios" name="service" value="Accesorios o actualización SSD/RAM">
+                    <label for="svc-accesorios">Accesorios o mejoras</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" id="svc-reparacion" name="service" value="Reparación electrónica">
+                    <label for="svc-reparacion">Reparación</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" id="svc-mantenimiento" name="service" value="Mantenimiento preventivo/correctivo">
+                    <label for="svc-mantenimiento">Mantenimiento</label>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="field">
+                <label for="contact-details">Detalles de tu equipo o necesidad <span class="req" aria-hidden="true">*</span></label>
+                <span id="contact-details-hint" class="hint">Indica marca, modelo, falla o presupuesto aproximado (mín. 10 caracteres).</span>
+                <textarea
+                  id="contact-details"
+                  name="details"
+                  rows="4"
+                  required
+                  minlength="10"
+                  maxlength="600"
+                  enterkeyhint="done"
+                  aria-describedby="contact-details-hint"
+                  data-error="contact-details-error"
+                ></textarea>
+                <div id="contact-details-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Cuéntanos brevemente qué necesitas (mínimo 10 caracteres).
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Enviar consulta por WhatsApp</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div id="contact-form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="site-logo" href="#inicio" aria-label="Ingeniería Area51 — Inicio">
+        <span class="logo-emblem" aria-hidden="true">
+          <img src="assets/logo-area51.svg" alt="" width="26" height="38">
+        </span>
+        <span class="logo-text">
+          <span class="logo-title">AREA51</span>
+          <span class="logo-sub">INGENIERÍA · FREDY ORTIZ</span>
+        </span>
+      </a>
+        <p class="footer-desc">
+          Venta, mantenimiento y reparación de computadores en Chiquinquirá, Boyacá.
+        </p>
+        <p class="footer-motto">
+          Servimos con tecnología, trabajamos como para Dios.
+          <span>Colosenses 3:23</span>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Navegación</h2>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#laboratorio">Taller</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#opiniones">Reseñas</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Contacto directo</h2>
+        <ul>
+          <li>Único local: Cl. 18 # 10 - 09, Chiquinquirá, Boyacá</li>
+          <li><a href="tel:+573103839770">+57 310 383 9770</a></li>
+          <li><a href="https://wa.me/573103839770" target="_blank" rel="noopener noreferrer">WhatsApp oficial</a></li>
+          <li><a href="https://www.area51.com.co/" target="_blank" rel="noopener noreferrer">area51.com.co</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> Ingeniería Area51 — Ingeniero Fredy Ortiz. Todos los derechos reservados.</p>
+      <p class="mono-meta">CHIQUINQUIRÁ, BOYACÁ</p>
+      <a class="staff-link" href="https://area51-taller.fredy-leonardo-ortiz.workers.dev/" rel="nofollow noopener">Acceso del personal</a>
+    </div>
+  </footer>
+
+  <!-- Botón flotante refinado de WhatsApp -->
+  <a
+    class="floating-wa"
+    href="https://wa.me/573103839770?text=Hola%20Ingenier%C3%ADa%20Area51%2C%20necesito%20asesor%C3%ADa%20t%C3%A9cnica."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp a Ingeniería Area51"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20.5 11.8A8.5 8.5 0 0 1 8.1 19.3L3.5 20.5L4.8 16A8.5 8.5 0 1 1 20.5 11.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9.3 9.2C9.5 8.8 9.8 8.7 10.1 8.7H10.6C10.8 8.7 11 8.8 11.1 9.1L11.7 10.5C11.8 10.7 11.8 10.9 11.6 11.1L11.1 11.6C11.5 12.4 12.2 13 13 13.4L13.5 12.9C13.7 12.7 13.9 12.7 14.1 12.8L15.5 13.4C15.8 13.5 15.9 13.7 15.9 13.9V14.4C15.9 14.8 15.6 15.2 15.1 15.3C14.1 15.5 12.5 15.1 11.1 13.7C9.7 12.3 9.1 10.7 9.3 9.2Z" fill="currentColor"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- MODAL NATIVO <dialog> PARA SOLICITUD RÁPIDA DE DIAGNÓSTICO / COTIZACIÓN -->
+  <dialog id="diagnostico-dialog" class="tech-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">TIENDA Y TALLER</p>
+        <h1 id="dialog-title">Cuéntanos qué necesitas</h1>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Cerrar ventana">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <p class="dialog-intro">
+      Llena estos datos y se abre el WhatsApp de
+      <strong>Ingeniería Area51 (310 383 9770)</strong>.
+    </p>
+
+    <form id="dialog-form" class="tech-form" novalidate>
+      <div class="field">
+        <label for="dialog-service">Servicio o consulta <span class="req" aria-hidden="true">*</span></label>
+        <input
+          type="text"
+          id="dialog-service"
+          name="service"
+          required
+          autofocus
+          value="Diagnóstico general"
+          data-error="dialog-service-error"
+        >
+        <div id="dialog-service-error" class="error-msg">
+          <span role="img" aria-label="Error">!</span> Indica el servicio o producto de interés.
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="dialog-name">Tu nombre <span class="req" aria-hidden="true">*</span></label>
+        <input
+          type="text"
+          id="dialog-name"
+          name="name"
+          required
+          minlength="2"
+          autocomplete="name"
+          enterkeyhint="next"
+          data-error="dialog-name-error"
+        >
+        <div id="dialog-name-error" class="error-msg">
+          <span role="img" aria-label="Error">!</span> Ingresa tu nombre para atenderte mejor.
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="dialog-device">Equipo, referencia o síntoma <span class="req" aria-hidden="true">*</span></label>
+        <span id="dialog-device-hint" class="hint">Ej: Portátil Lenovo no da video / Cotizar SSD 1TB / Ensamble PC diseño.</span>
+        <textarea
+          id="dialog-device"
+          name="device"
+          rows="3"
+          required
+          minlength="6"
+          aria-describedby="dialog-device-hint"
+          data-error="dialog-device-error"
+        ></textarea>
+        <div id="dialog-device-error" class="error-msg">
+          <span role="img" aria-label="Error">!</span> Describe brevemente tu equipo o consulta.
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="button" class="btn btn-outline" data-close-dialog>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Abrir en WhatsApp →</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- LIGHTBOX NATIVO <dialog> PARA GALERÍA DE TRABAJOS -->
+  <dialog id="gallery-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-media-col">
+        <div class="visual-frame visual-frame--lightbox">
+          <img
+            id="lightbox-image"
+            src="assets/images/taller/ventilador.jpg"
+            alt=""
+            width="1152"
+            height="864"
+          >
+          <div class="frame-corners" aria-hidden="true"></div>
+        </div>
+        <div class="lightbox-nav">
+          <span class="mono-meta" id="lightbox-counter">01 / 06</span>
+          <div class="lightbox-nav-buttons">
+            <button type="button" class="btn btn-outline btn-sm" id="lightbox-prev" aria-label="Trabajo anterior">
+              ← Anterior
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="lightbox-next" aria-label="Siguiente trabajo">
+              Siguiente →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lightbox-info-col">
+        <div class="dialog-header">
+          <div>
+            <p class="eyebrow" id="lightbox-meta">TRABAJO 01 · MANTENIMIENTO</p>
+            <h1 id="lightbox-title">Detalle del trabajo</h1>
+          </div>
+          <button type="button" class="dialog-close" data-close-lightbox aria-label="Cerrar visor" autofocus>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <dl class="case-specs">
+          <div class="case-spec-item">
+            <dt>Qué se ve</dt>
+            <dd id="lightbox-shows"></dd>
+          </div>
+          <div class="case-spec-item">
+            <dt>Para qué sirve</dt>
+            <dd id="lightbox-why"></dd>
+          </div>
+        </dl>
+
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-primary" id="lightbox-quote-btn">
+            Cotizar un trabajo similar →
+          </button>
+          <a
+            class="btn btn-outline"
+            id="lightbox-wa-link"
+            href="https://wa.me/573103839770"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
