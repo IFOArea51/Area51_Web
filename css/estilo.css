@@ -90,6 +90,7 @@ h1{font-size:clamp(26px,8.3vw,44px)}
 .tienda-texto{padding:40px var(--lado) var(--alto)}
 @media(min-width:800px){.tienda{display:grid;grid-template-columns:1fr 1fr}.tienda-foto{position:relative;min-height:600px}.tienda-foto img{position:absolute;inset:0;height:100%}.tienda-texto{padding:var(--alto) var(--lado) var(--alto) 64px;align-self:center}.tienda .renglones a{font-size:25px;min-height:76px}}
 
+.negocio{padding:var(--alto) var(--lado)}.renglones small{display:block;margin-top:6px;font-size:16px;font-weight:400;line-height:1.35}.negocio .renglones a{padding:16px 0}@media(hover:hover){.negocio .renglones a:hover{color:var(--oro)}}@media(min-width:800px){.negocio{display:grid;grid-template-columns:5fr 7fr;gap:64px}.negocio .renglones{margin:0}.negocio .renglones a{font-size:25px}}
 .pasos{padding:var(--alto) var(--lado)}.pasos h2{max-width:14ch}
 .pasos ol{counter-reset:p;margin-top:36px;display:grid;gap:26px}
 .pasos li{counter-increment:p;position:relative;padding-left:64px}.pasos li::before{content:counter(p);position:absolute;left:0;top:-6px;font-size:52px;line-height:1;font-weight:800;font-stretch:125%}
